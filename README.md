@@ -23,6 +23,12 @@ See [architecture.mmd](assets/diagrams/architecture.mmd). The app uses Python, p
 
 ![Application screenshot](assets/screenshots/application.png)
 
+*Overview: synthetic fraud-alert controls, review metrics, and alert-population distributions.*
+
+![Data exploration](assets/screenshots/02_analytical_workflow.png)
+
+*Data exploration: inspects the generated alert population and review priorities.*
+
 ## Repository structure
 
 `app.py` contains the Streamlit UI; `src/model.py` creates data, trains, and evaluates the time-based queue; `tests/` checks chronology, reproducibility, and capacity; `docs/` contains project documentation and a model card.
