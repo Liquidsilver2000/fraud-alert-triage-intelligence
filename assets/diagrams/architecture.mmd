@@ -1,0 +1,7 @@
+flowchart LR
+  A[Seeded timestamped synthetic alerts] --> B[Chronological 70 / 30 split]
+  B --> C[Class-weighted logistic regression]
+  C --> D[Later-period holdout risk scores]
+  D --> E[Capacity-constrained queue ranking]
+  E --> F[Average precision and precision/recall at capacity]
+  F --> G[Investigator review and CSV export]
